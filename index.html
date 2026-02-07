@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>RD MULTIMARCAS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar home">
+  <div class="brand">
+    <img src="./image/WhatsApp Image 2026-01-27 at 15.30.27.jpeg" class="logo destaque">
+    <h1>RD MULTIMARCAS</h1>
+  </div>
+
+  <nav>
+    <a href="avaliacoes.html">Avaliações</a>
+    <a href="minhas-compras.html">Minhas Compras</a>
+    <a href="carrinho.html">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span id="cartCount">0</span>
+    </a>
+  </nav>
+</header>
+
+<section class="produtos-wrapper">
+  <div class="produtos">
+
+    <div class="card" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <img src="./image/B,W.jpeg">
+      <h3>Camiseta Puma BMW Motorsport</h3>
+      <p class="preco">R$ 49,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta Dri Fit Azul',59.90,'./image/DRI FIT A.jpeg')">
+      <img src="./image/DRI FIT A.jpeg">
+      <h3>Camiseta Dri Fit Azul</h3>
+      <p class="preco">R$ 59,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta Dri Fit Preta',69.90,'./image/DRI FIT P.jpeg')">
+      <img src="./image/DRI FIT P.jpeg">
+      <h3>Camiseta Dri Fit Preta</h3>
+      <p class="preco">R$ 69,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta Puma Logo',49.90,'./image/PUMA B.jpeg')">
+      <img src="./image/PUMA B.jpeg">
+      <h3>Camiseta Puma Logo</h3>
+      <p class="preco">R$ 49,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta Puma Branca',49.90,'./image/PUMA P.jpeg')">
+      <img src="./image/PUMA P.jpeg">
+      <h3>Camiseta Puma Branca</h3>
+      <p class="preco">R$ 49,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta TN',49.90,'./image/TN.jpeg')">
+      <img src="./image/TN.jpeg">
+      <h3>Camiseta TN</h3>
+      <p class="preco">R$ 49,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta World Tour',69.90,'./image/WORLD.jpeg')">
+      <img src="./image/WORLD.jpeg">
+      <h3>Camiseta World Tour</h3>
+      <p class="preco">R$ 69,90</p>
+    </div>
+
+    <div class="card" onclick="abrirModalProduto('Camiseta Zara Listrada',59.90,'./image/ZARAA.jpeg')">
+      <img src="./image/ZARAA.jpeg">
+      <h3>Camiseta Zara Listrada</h3>
+      <p class="preco">R$ 59,90</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL PRODUTO -->
+<div id="modalProduto" class="modal">
+  <div class="modal-content">
+    <h3 id="modalNomeProduto"></h3>
+    <p id="modalPrecoProduto"></p>
+
+    <div class="tamanhos">
+      <button onclick="addCarrinho('P')">P</button>
+      <button onclick="addCarrinho('M')">M</button>
+      <button onclick="addCarrinho('G')">G</button>
+    </div>
+
+    <button class="sec" onclick="fecharModalProduto()">Cancelar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
